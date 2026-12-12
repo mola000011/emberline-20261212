@@ -1,6 +1,8 @@
 # EMBERLINE — the last train through the frozen world
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/mola000011/emberline-20261212/rank.svg)
+![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/mola000011/emberline-20261212/reward.svg)
 
 A roguelike deckbuilder for [Make the best roguelike deckbuilder game](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600) on make.fun.
 
